@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1A1A1A;
+  --primary: #1A1A1A;
+  --secondary: #F5F5F5;
+  --surface: #FAFAFA;
+  --accent: #D4AF37;
+  --text-primary: #000000;
+  --text-secondary: #595959;
+}
+
+@theme {
+  --font-display: var(--font-playfair);
+  --font-sans: var(--font-lato);
+  
+  --color-canvas: var(--background);
+  --color-ink: var(--foreground);
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-text-dim: var(--text-secondary);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Utilities */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
